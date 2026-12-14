@@ -6,7 +6,7 @@ official government service.
 
 ## Live app
 
-After the GitHub Pages workflow runs, the class can open:
+After GitHub Pages is enabled from the `gh-pages` branch, the class can open:
 
 **https://muneeb-here.github.io/Clean-Pakistan/**
 
@@ -86,5 +86,11 @@ src/
 
 ## Free deployment
 
-The repository includes `.github/workflows/deploy.yml`. Push to `main` and GitHub
-Actions will build and publish the app to GitHub Pages.
+The repository includes a `gh-pages` branch containing the production build.
+In the repository's GitHub Pages settings, choose:
+
+- Source: **Deploy from a branch**
+- Branch: **gh-pages**
+- Folder: **/(root)**
+
+Save the settings and wait one or two minutes for the URL to become available.
