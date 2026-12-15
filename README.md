@@ -21,12 +21,11 @@ honestly.
 
 | Student name | Module | What to demonstrate |
 | --- | --- | --- |
-| Student 1 | Citizen reporting | Submit a complaint, add an image, pin a location and open "My reports" |
-| Student 2 | Dispatcher review | Select a complaint, review a duplicate candidate, set priority and assign a department |
-| Student 3 | Officer and public services | Mark work complete, open the public map/notices and explain analytics |
+| Muneeb | Citizen reporting | Submit a complaint, add an image, pin a location and open "My reports" |
+| Mazz Raza | Dispatcher review | Select a complaint, review a duplicate candidate, set priority and assign a department |
+| Suliman | Officer and public services | Mark work complete, open the public map/notices and explain analytics |
 
-Replace `Student 1`, `Student 2` and `Student 3` with the actual team member
-names before the presentation.
+
 
 ## Run locally
 
